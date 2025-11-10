@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/avicon-16x16.png">
+    <link rel="manifest" href="site.webmanifest">
+    <title>Traveling to Kazakhstan</title>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-logo">Путешествия по Казахстану</div>
+        <ul class="navbar-links">
+          <li><a href="#" onclick="showInfo('astana')">Астана</a></li>
+          <li><a href="#" onclick="showInfo('almaty')">Алматы</a></li>
+          <li><a href="#" onclick="showInfo('shymkent')">Шымкент</a></li>
+        </ul>
+      </nav>
+      
+    <div class="language-switcher" style="text-align: right; padding: 10px;">
+        <button class="language-btn" onclick="setLanguage('ru')">🇷🇺 Рус</button>
+        <button class="language-btn" onclick="setLanguage('en')">🇬🇧 Eng</button>
+    </div>
+    
+    <div class="map-wrapper">
+        <div class="map-inner" id="mapInner">
+            <img src="depositphotos_386573328-stock-illustration-kazakhstan-highly-detailed-physical-map.jpg" alt="Карта Казахстана" class="map-image">
+          </div>
+
+        <div class="city" style="top: 29.2%; left: 61%;" data-name="astana" onclick="showInfo('astana')"></div>
+        <div class="city" style="top: 74.5%; left: 77.5%;" data-name="almaty" onclick="showInfo('almaty')"></div>
+        <div class="city" style="top: 85%; left: 59%;" data-name="shymkent" onclick="showInfo('shymkent')"></div>
+
+        <div class="info-box" id="infoBox" style="display: none;">
+            <button class="close-btn" onclick="closeInfoBox()">X</button>
+            <img id="cityImage" src="https://www.akorda.kz/public/assets/media/uploadMedia/1722433963_photo_5282947874914688827_y.jpg" alt="">
+            <h3 id="cityTitle"></h3>
+            <p id="cityDesc"></p>
+          
+            <div class="city-places" id="cityPlaces">
+             
+            </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
